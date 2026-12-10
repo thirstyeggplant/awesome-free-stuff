@@ -46,6 +46,7 @@ People near you giving away what they no longer need, so it does not go to landf
 - [WorldCat](https://search.worldcat.org) - Searches the catalogues of thousands of libraries and says which one near you has a book.
 - [Directory of Open Access Journals](https://doaj.org) - An index of academic journals that anyone can read without paying.
 - [arXiv](https://arxiv.org) - Research papers in physics, mathematics, computer science and nearby fields, free to read.
+- [Library of Alexandria](https://libraryofalexandria.com/collections/free-books) - 200,000+ classic books to read and listen to, in 25 languages, with a free preview of every book and a free trial.
 
 ## Courses and learning
 
