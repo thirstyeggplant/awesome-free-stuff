@@ -103,6 +103,7 @@ Programs that are free for good, most of them open source.
 - [0 A.D.](https://play0ad.com) - An open-source strategy game of ancient warfare.
 - [The Battle for Wesnoth](https://www.wesnoth.org) - A turn-based fantasy strategy game with many campaigns.
 - [r/FreeGameFindings](https://www.reddit.com/r/FreeGameFindings/) - A community that posts games while they are being given away.
+- [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) - A daily five-tin Japanese kanji reading puzzle built from real tea packaging terms, playable free in a browser with no account; published by a tea shop.
 
 ## Pictures, fonts and sounds to use in your own work
 
